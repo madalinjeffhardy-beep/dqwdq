@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sorry — A Little Apology</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="title">Hey <span id="recipient">[Name]</span> 💌</h1>
+
+    <section class="card">
+      <p class="haiku">I tripped on my words —<br>they fell and broke the moment,<br>can we stitch it back?</p>
+
+      <div class="actions">
+        <button id="readMore" class="btn">Read more</button>
+        <button id="confettiBtn" class="btn muted">Make it rain confetti 🎉</button>
+      </div>
+
+      <p class="caption">Short & sweet apology. Click <strong>Read more</strong> for a little note.</p>
+    </section>
+
+    <footer class="footer">
+      <label>
+        From: <input id="sender" placeholder="Your name" />
+      </label>
+      <button id="save" class="btn tiny">Save name</button>
+    </footer>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button class="close" id="closeModal" aria-label="Close">×</button>
+      <h2>Dear <span id="modalRecipient">[Name]</span>,</h2>
+      <p id="longMessage">Hi — I’m really sorry for what happened. I take responsibility for my actions, I miss the good we had, and I hope we can talk when you’re ready. No pressure — just honesty and hope.</p>
+      <div class="modal-actions">
+        <a id="mailBtn" class="btn" href="mailto:?subject=Hi%20there&amp;body=Hi%20%5BName%5D%2C%0A%0AI%20wanted%20to%20say%20I%27m%20sorry.%20%0A%0A%5BWrite%20your%20message%20here%5D">Send an email</a>
+        <button id="closeModal2" class="btn muted">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>

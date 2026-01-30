@@ -1,0 +1,66 @@
+:root{
+  --bg:#fff6fb;
+  --accent:#ff6b81;
+  --accent-2:#ffd166;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:linear-gradient(180deg,var(--bg),#fff);
+  color:#111827;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:2rem;
+}
+.wrap{
+  width:100%;
+  max-width:720px;
+  text-align:center;
+}
+.title{
+  font-family:Pacifico, cursive;
+  font-size:2.4rem;
+  margin:0 0 1rem 0;
+  color:var(--accent);
+  text-shadow:0 2px 0 rgba(0,0,0,0.03);
+}
+.card{
+  background:linear-gradient(135deg, rgba(255,255,255,0.8), rgba(255,241,249,0.9));
+  border-radius:16px;
+  padding:2rem;
+  box-shadow:0 8px 30px rgba(16,24,40,0.08);
+  margin-bottom:1rem;
+}
+.haiku{
+  font-size:1.15rem;
+  line-height:1.5;
+  margin:0 0 1rem 0;
+  color:#0f172a;
+  letter-spacing:0.2px;
+}
+.actions{display:flex;gap:0.6rem;justify-content:center;margin-bottom:0.6rem}
+.btn{
+  background:var(--accent);
+  color:white;
+  border:0;
+  padding:0.6rem 1rem;
+  border-radius:999px;
+  cursor:pointer;
+  font-weight:600;
+}
+.btn.muted{background:linear-gradient(90deg,var(--accent-2),var(--accent));color:#222}
+.btn.tiny{padding:0.3rem 0.6rem;font-size:0.9rem}
+.caption{color:var(--muted);font-size:0.9rem}
+.footer{display:flex;gap:0.6rem;align-items:center;justify-content:center;margin-top:0.6rem}
+footer input{padding:0.4rem 0.6rem;border-radius:8px;border:1px solid #e5e7eb}
+.modal{position:fixed;inset:0;display:grid;place-items:center;background:rgba(3,7,18,0.5);opacity:0;pointer-events:none;transition:opacity .18s}
+.modal[aria-hidden="false"]{opacity:1;pointer-events:auto}
+.modal-inner{background:white;border-radius:12px;padding:1.6rem;max-width:520px;width:90%;position:relative;box-shadow:0 20px 60px rgba(2,6,23,0.4)}
+.close{position:absolute;right:12px;top:8px;border:0;background:transparent;font-size:1.4rem;cursor:pointer}
+.modal-actions{display:flex;gap:0.6rem;margin-top:1rem;justify-content:flex-end}
+#confettiCanvas{position:fixed;pointer-events:none;top:0;left:0;width:100%;height:100%;z-index:20}
+@media (max-width:480px){.title{font-size:1.8rem}.haiku{font-size:1rem;padding:0 1rem}.actions{flex-direction:column}}
